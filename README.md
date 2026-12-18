@@ -19,8 +19,6 @@ CatBoot is a freestanding x86-64 UEFI bootloader (`catbootx64.efi`) and cross-pl
 | Cross-OS Installer / NVRAM Tool | Native `catboot-helper` interactive shell for Windows and Linux | Linux only (`bootctl`) | `refind-install` scripts | `grub-install` (Linux) |
 | Toolchain Portability | Identical `Clang/LLVM + NASM + CMake + Ninja` build on Windows and Linux | Linux / Meson | Linux / EDK2 | Linux autotools |
 
-<img width="1024" height="713" alt="catboot" src="https://github.com/user-attachments/assets/3b713919-f626-41a4-aef3-376e4efcfd85" />
-
 ### Key Technical Highlights
 
 - **Zero Flicker Double-Buffered GOP UI**: All text, framed menu layout, cat logo, and shortcut hints render into cached system RAM and flush only changed regions via SSE2 64-byte bursts (`asm_gop_present_rect`).
