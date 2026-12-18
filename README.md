@@ -1,3 +1,4 @@
+
 # CatBoot
 
 CatBoot is a freestanding x86-64 UEFI bootloader (`catbootx64.efi`) and cross-platform NVRAM management shell (`catboot-helper`), written in NASM x86-64 Assembly and freestanding C++20 with zero external runtime or OS dependencies.
@@ -17,6 +18,8 @@ CatBoot is a freestanding x86-64 UEFI bootloader (`catbootx64.efi`) and cross-pl
 | Bootloader Interface Variables | `LoaderInfo`, `LoaderEntrySelected`, `LoaderEntryDefault`, `LoaderEntryOneShot`, `LoaderConfigTimeout`, `LoaderTimeInitUSec`, `LoaderTimeMenuUSec` | Native | Partial | No |
 | Cross-OS Installer / NVRAM Tool | Native `catboot-helper` interactive shell for Windows and Linux | Linux only (`bootctl`) | `refind-install` scripts | `grub-install` (Linux) |
 | Toolchain Portability | Identical `Clang/LLVM + NASM + CMake + Ninja` build on Windows and Linux | Linux / Meson | Linux / EDK2 | Linux autotools |
+
+<img width="1024" height="713" alt="catboot" src="https://github.com/user-attachments/assets/3b713919-f626-41a4-aef3-376e4efcfd85" />
 
 ### Key Technical Highlights
 
